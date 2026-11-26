@@ -1,0 +1,35 @@
+main{
+    background-color: #F5F5F4;
+    color: #292524;
+    font-family:  Arial, Helvetica, sans-serif;
+}
+header, footer{
+    background-color: #4D7C0F;
+    padding: 20px;
+}
+.skill-card{
+    border: 3px solid #D9C5A1;
+    border-radius: 25px ;
+    padding:20px;
+    text-align: center;
+    margin: 15px;
+
+}
+.skill-container{
+    gap: 15px;
+    display: flex;
+    
+}
+
+@media(Max-Width: 600px) {
+    .skill-card{
+        width: 70%;
+    }
+    .skill-container{
+    gap: 10px;
+    flex-direction: column;
+}
+}
+.profile{
+    text-align: center;
+}
